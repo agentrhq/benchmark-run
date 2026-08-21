@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "78bdcade-3ac8-46a9-bd6f-1f4c1c219a5f",
+  "effective_index": 71,
+  "raw_index": 54,
+  "category": "InteractionTests",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "done",
+  "judgement": {
+    "reasoning": "The task required navigating to the provided hidden-labels form, filling all required fields including creating/providing an upload file if needed, submitting the form, and validating successful submission. The trajectory shows the agent inspected the DOM to identify the required inputs (`email`, `state`, `birthDate`, required contact radio, and `fileUpload`), then filled them with valid values, selected California, entered a valid birth date, checked the email contact option, and attached an in-memory text file named `required-upload.txt`. The second tool result confirms the form state before submission, and the final body text plus screenshot show the success banner: \"Success! Form submitted successfully! The secret is: dumbledore,\" which validates completion. Tool usage was effective and efficient with no failures shown, and browser handling was stable. The only weak point is the extremely terse final user-facing output (`done`), but the underlying task itself was completed successfully and verified by screenshot and DOM state.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 6,
+    "tool_calls": 2,
+    "total_duration": 28.09380104090087,
+    "tokens": 17015,
+    "agent_turns": 5,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 16304,
+      "cached_read_input_tokens": 13312,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 711,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.109506
+  }
+}

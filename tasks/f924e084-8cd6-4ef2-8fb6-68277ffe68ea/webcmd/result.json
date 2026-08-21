@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "f924e084-8cd6-4ef2-8fb6-68277ffe68ea",
+  "effective_index": 90,
+  "raw_index": 38,
+  "category": "OM2W2",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "1) AAUW Selected Professions Fellowship \u2014 $20,000; deadline February 18, 2027. Supports women pursuing a first full-time master\u2019s/professional STEM degree; computer science is eligible. Source: https://www.aauw.org/resources/programs/fellowships-grants/selected-professions-fellowship-program/ | 2) VIP Women in Technology Scholarship (WITS) \u2014 up to $2,500; deadline June 30, 2026. Women pursuing graduate degrees in computer science or related IT fields at U.S. universities may apply; U.S. citizenship or legal residency is required. Source: https://trustvip.com/wits-program-faqs/ | 3) BHW Group Women in STEM Scholarship \u2014 $3,000; typical deadline April 30 (applications accepted January 1\u2013April 30 annually). Open to women pursuing undergraduate or master\u2019s STEM degrees, including computer science. Source: https://thebhwgroup.com/scholarship | 4) ACM-W Computer Science Research Conference Scholarship \u2014 up to $600 for intracontinental travel or $1,200 for intercontinental travel; deadlines are February 15, April 15, June 15, August 15, October 15, and December 15, depending on conference dates (next listed deadline: October 15, 2026). Targets undergraduate and graduate computer-science students while advancing women\u2019s participation in computing research. Source: https://women.acm.org/scholarships/ | 5) Society of Women Engineers Collegiate/Graduate Scholarships \u2014 typically $1,000\u2013$5,000; latest observed collegiate/graduate deadline was February 2, 2026, with the 2027\u201328 window described as early December through late January. Supports bachelor\u2019s and graduate students in engineering, engineering technology, or computer science. Source: https://swe.org/apply-for-a-swe-scholarship-separate-deadlines/",
+  "judgement": {
+    "reasoning": "The task required five opportunities that all satisfy a tight filter: specifically targeted at, or exclusively available to, female graduate students; open to female U.S. citizens enrolled in computer science graduate programs at U.S. universities; and with name, award amount, and deadline. The agent did gather some relevant sources and correctly extracted usable details for AAUW Selected Professions Fellowship and likely VIP WITS. It also found award/deadline information for ACM-W and BHW, and attempted to research SWE.\n\nWhat did not work is more important. Several listed opportunities do not clearly meet the user\u2019s eligibility criteria. The BHW Group scholarship is for women in STEM broadly and includes undergraduates, so it is not specifically for female graduate students. ACM-W is a research conference travel scholarship, not a general scholarship/fellowship for enrolled female U.S. citizen graduate students, and the final answer does not establish the U.S.-citizen requirement. SWE was blocked by Cloudflare bot/security verification, so the agent could not verify the scholarship details on the target site and instead relied on Google snippets and secondary hints. That is a critical verification failure for one of the five required items. More broadly, the final list does not prove that all five are open to female U.S. citizens in computer science graduate programs at U.S. universities.\n\nTool usage was mixed. Browser navigation worked for Google, VIP, BHW, ACM-W, and AAUW, but one browser run timed out on AAUW accordion extraction, and the SWE page hit a security verification wall. Because the agent still used SWE in the final answer despite the anti-bot block, tool effectiveness is materially compromised. The reasoning was partially sound in searching official pages, but the filtering against the user\u2019s exact eligibility constraints was too loose. Output formatting was acceptable, but correctness and completeness were not.\n\nOverall, a user asking for a vetted list of five qualifying scholarships/fellowships would likely be dissatisfied because at least several entries are only partial matches and one key source was blocked by bot protection rather than actually verified.",
+    "verdict": false,
+    "failure_reason": "The final list does not contain five clearly qualifying opportunities under the user\u2019s exact criteria. At least some entries, including BHW and ACM-W, are not specifically for female graduate students and do not establish the required U.S.-citizen CS-graduate eligibility. The SWE entry was not verified because the agent hit Cloudflare security verification and still used inferred details. Because one required item was blocked and multiple results are only partial matches, the task was not completed successfully.",
+    "impossible_task": false,
+    "reached_captcha": true
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png"
+    ]
+  },
+  "status": "completed",
+  "score": 0,
+  "metrics": {
+    "steps": 32,
+    "tool_calls": 17,
+    "total_duration": 164.12155466689728,
+    "tokens": 65967,
+    "agent_turns": 19,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 62356,
+      "cached_read_input_tokens": 235520,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 3611,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.5378700000000001
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "36f4e2db-4387-4163-99c3-c221d63a9733",
+  "effective_index": 7,
+  "raw_index": 41,
+  "category": "InteractionTests",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "done",
+  "judgement": {
+    "reasoning": "The task required three key actions: open the specified URL, read the text rendered inside the canvas CAPTCHA, and enter that exact text so the page marks the challenge complete. The agent navigated to the correct page, inspected the page state, identified the canvas challenge, and then filled the input with `CAPTCHA123`. The second screenshot and DOM verification both show the input populated with `CAPTCHA123` and the success state visible: `Challenge completed successfully! You read the CAPTCHA text correctly.` Tool usage was effective overall: the browser commands worked, screenshots were captured, and the agent validated completion programmatically. The only mild issue is that the final user-facing output was just `done`, which is minimal, but since the page action itself was completed successfully, task satisfaction is still met.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": true
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 9,
+    "tool_calls": 3,
+    "total_duration": 39.00330904102884,
+    "tokens": 14635,
+    "agent_turns": 6,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 13431,
+      "cached_read_input_tokens": 25600,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 1204,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.11607500000000003
+  }
+}

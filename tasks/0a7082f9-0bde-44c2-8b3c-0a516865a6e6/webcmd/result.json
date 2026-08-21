@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "0a7082f9-0bde-44c2-8b3c-0a516865a6e6",
+  "effective_index": 28,
+  "raw_index": 85,
+  "category": "BrowseComp",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "Ameesha Patel",
+  "judgement": {
+    "reasoning": "The user\u2019s task was to identify an actor matching a multi-part biographical clue set. The ground truth is [REDACTED], and the agent\u2019s final answer was exactly [REDACTED], so the key task requirement was satisfied. The trajectory shows the agent used browser search appropriately to validate several clue components: unmarried status, Tufts University degree, Guinness-linked debut film, Bigg Boss appearance, flight controversy, sibling, and grandfather/street clue. Tool usage was effective enough for the task: searches executed successfully, screenshots show Google result pages loading correctly, and there is no evidence of broken navigation, fabricated page interactions, or skipped essential research steps. Output quality was correct because the final response matched the required identity exactly and did not add unsupported extra claims. Overall, despite a fairly minimal final response and limited visible corroboration in the trace, the result aligns with the verified ground truth and fulfills the user\u2019s intent.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 6,
+    "tool_calls": 2,
+    "total_duration": 43.94452079106122,
+    "tokens": 17147,
+    "agent_turns": 4,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 15922,
+      "cached_read_input_tokens": 11264,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 1225,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.121992
+  }
+}

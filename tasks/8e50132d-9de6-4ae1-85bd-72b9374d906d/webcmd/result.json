@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "8e50132d-9de6-4ae1-85bd-72b9374d906d",
+  "effective_index": 69,
+  "raw_index": 14,
+  "category": "WebBenchREAD",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "BATS Improv presents: Cave Match 8/1/26 - 8/22/26 [SHO] \u2014 From $17.79; Dancing Queen ABBA Glitter Disco SF \u2014 From $23.30; CHAI RAVE SF: ONE YEAR ANNIVERSARY @ AUDIOSF + BELLA ON AUG 22nd! \u2014 From $12.24; Sip, Snack & Stand-up: The Neuro Sparkly Merienda Experience \u2014 From $35.00; Mindchatter (DJ Set) \u2014 From $24.14; How Downtown Became Modern - The work of Hertzka & Knowles [Walking Tour] \u2014 From $33.85; Ride the Big Art Loop: Bay Shoreline \u2014 From $0.00; Up and Down San Francisco Stairways \u2014 From $0.00; Exclusive Hossfeld Vineyards Wine Tasting at Embarc Wines \u2014 From $36.77; I HEART Y2K 2000\u2019s HIP HOP, R&B, DANCEHALL @ PANAME 10PM \u2014 From $0.00; Drag Show Brunch \u2014 From $17.85; ERIC LUTTRELL at The Hotel VIA Rooftop \u2014 From $26.07; La Plan\u00e8te Sauvage with live score by Morricone Youth \u2014 From $17.85; HABIBI PLEASE \u2014 A MIDDLE EASTERN PARTY | SAT, AUG 22 | MADARAE SF \u2014 From $0.00; Musical Improv with Brian Lohmann and Joshua Raoul Brody [PRQ-I] \u2014 From $473.05; Six Word Live Presents: Stories of Building Change from the Ground Up \u2014 From $12.36",
+  "judgement": {
+    "reasoning": "The task required the agent to use Eventbrite\u2019s search/location controls to find San Francisco, CA events for the upcoming weekend and then list the events with their ticket price ranges. The agent eventually managed to set the location to San Francisco and click the `This weekend` tab on the homepage, so it did reach a relevant results view after several failed attempts, including navigation to broken Eventbrite URLs and an accidental click into the product updates page. Tool usage was mixed: some browser actions timed out or hit interception issues, but the browser itself stayed functional and the agent recovered.\n\nThe main problem is task satisfaction and output quality. The final answer lists only a subset of events without demonstrating that it exhausted the result set, so `each event` was not satisfied. It also reported `From $X` values rather than ticket price ranges as requested. Several listed items were not directly validated in the visible screenshots, and although DOM text can justify some extraction, the agent did not clearly show a complete scrape of all weekend results before concluding. Overall, the trajectory shows partial success in reaching the correct page state, but the final result is incomplete and not in the exact requested form.",
+    "verdict": false,
+    "failure_reason": "The agent only provided a partial list of San Francisco weekend events and did not establish that it captured all events shown on the results page. It also returned starting prices (`From $...`) instead of ticket price ranges as requested. The workflow included multiple failed interactions and a detour to an unrelated product-updates page before partial recovery. Because the final output was incomplete and not in the exact requested format, the task was not fully completed.",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png",
+      "screenshots/004.png",
+      "screenshots/005.png"
+    ]
+  },
+  "status": "completed",
+  "score": 0,
+  "metrics": {
+    "steps": 34,
+    "tool_calls": 16,
+    "total_duration": 260.24514229106717,
+    "tokens": 69575,
+    "agent_turns": 19,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 66341,
+      "cached_read_input_tokens": 260608,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 3234,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.559029
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "0be6ba06-8e22-4f62-be27-691dc882a68a",
+  "effective_index": 48,
+  "raw_index": 89,
+  "category": "BrowseComp",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "J. Yoon",
+  "judgement": {
+    "reasoning": "The task was to identify the deceased band member from a chain of clues. The agent\u2019s searches surfaced evidence tying the 2021 death in May to M.C. The Max member J. Yoon, and the final response named that person. The trajectory was sparse and did not explicitly verify every intermediate clue in the prompt, but it did find a direct search result matching the decisive condition: a member of the relevant band died in May 2021, before 2023, and that member was J. Yoon. Tool use was effective enough for the answering task, with no visible browser failures, login issues, or captcha interruptions. Output quality was concise and the answer corresponds to the ground-truth person, despite minor punctuation/spacing variation.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 5,
+    "tool_calls": 2,
+    "total_duration": 24.756179166026413,
+    "tokens": 10904,
+    "agent_turns": 4,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 10301,
+      "cached_read_input_tokens": 10240,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 603,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.074715
+  }
+}

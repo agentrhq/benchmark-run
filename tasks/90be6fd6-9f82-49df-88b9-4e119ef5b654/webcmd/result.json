@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "90be6fd6-9f82-49df-88b9-4e119ef5b654",
+  "effective_index": 77,
+  "raw_index": 75,
+  "category": "GAIA",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "19/02/2009",
+  "judgement": {
+    "reasoning": "The user asked for the date when a picture of St. Thomas Aquinas was first added to the Wikipedia page for \"Principle of double effect,\" in DD/MM/YYYY format. The agent navigated to the article, inspected the current page and revision history, then used history pages and old revisions to determine when the relevant image first appeared. It performed a binary-search-style check across revisions for the presence of the Thomas Aquinas image and identified the boundary between a revision without the image (18 January 2009) and the first revision with it (06:41, 19 February 2009). It then verified the corresponding diff, which showed the addition of `{{Thomism}}`, consistent with the screenshot evidence that this template introduced the St. Thomas Aquinas image box. Tool usage was effective, the browser interactions succeeded, and the final answer exactly matched the required format and the verified ground truth. Overall, the task was completed successfully and the user would receive the correct date.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png",
+      "screenshots/004.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 20,
+    "tool_calls": 9,
+    "total_duration": 106.81614237488247,
+    "tokens": 21405,
+    "agent_turns": 11,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 18809,
+      "cached_read_input_tokens": 80384,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 2596,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.212117
+  }
+}

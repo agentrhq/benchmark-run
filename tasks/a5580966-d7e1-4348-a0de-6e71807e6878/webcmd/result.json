@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "a5580966-d7e1-4348-a0de-6e71807e6878",
+  "effective_index": 58,
+  "raw_index": 91,
+  "category": "BrowseComp",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "1942",
+  "judgement": {
+    "reasoning": "The user task was to identify the year of the event commemorated by a monument matching several constraints: in former Yugoslavia, in one of Bosnia's top 4 largest cities by the 2013 census, constructed before 1970, and by an artist born in 1928. The agent's trajectory successfully narrowed this to the Zenica memorial on Smetovi Hill, confirmed Zenica as Bosnia's fourth-largest city by the 2013 census, confirmed the monument was completed in 1968, and found that the memorial honors Partisan soldiers massacred in the spring of [REDACTED]. The final answer given was `[REDACTED]`, which exactly matches the ground truth. Tool usage was effective enough for the task: Google searches returned the relevant snippets, screenshots show the searches were performed, and there were no major browser failures. The reasoning path included some exploratory noise and one early mistaken hypothesis about Du\u0161an D\u017eamonja, but the agent recovered and produced the correct result without inventing unsupported facts in the final answer. Overall, the task was completed successfully and the output format was acceptable for the question asked.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 9,
+    "tool_calls": 4,
+    "total_duration": 41.49173870915547,
+    "tokens": 22885,
+    "agent_turns": 6,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 21759,
+      "cached_read_input_tokens": 18944,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 1126,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.15204700000000002
+  }
+}

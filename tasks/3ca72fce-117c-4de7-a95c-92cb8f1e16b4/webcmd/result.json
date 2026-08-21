@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "3ca72fce-117c-4de7-a95c-92cb8f1e16b4",
+  "effective_index": 13,
+  "raw_index": 82,
+  "category": "BrowseComp",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "Mallorca, Spain",
+  "judgement": {
+    "reasoning": "The task was to identify a November 2019 article from a media company founded in the 1960s, determine the only professional athlete named in that article, then use a January 2020 article from a media company originating in the 1950s to find that athlete's hometown. The agent\u2019s search process was noisy and included several weak or irrelevant queries, but it eventually found a decisive Google result for the January 10, 2020 Sports Illustrated article about Rafael Nadal. That result explicitly stated the athlete\u2019s hometown as \"[REDACTED],\" which matches the verified ground truth exactly.\n\nWhat went well: the agent persisted through multiple searches, found the relevant 2020 article snippet, and extracted the correct hometown. What didn\u2019t work well: much of the earlier trajectory was inefficient, speculative, and did not rigorously prove the exact November 2019 source article or the media-company-founding constraints. Tool usage was somewhat inefficient but functional; there is no evidence of failed critical interactions, browser crash, or blocked access. Output quality was correct and concise. Overall, despite a messy trajectory, the user-facing task outcome was correct and satisfied the ground truth.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 27,
+    "tool_calls": 13,
+    "total_duration": 126.20421954197809,
+    "tokens": 35857,
+    "agent_turns": 15,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 31809,
+      "cached_read_input_tokens": 166400,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 4048,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.36368500000000004
+  }
+}

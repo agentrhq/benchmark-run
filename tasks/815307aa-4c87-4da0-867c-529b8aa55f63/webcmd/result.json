@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "815307aa-4c87-4da0-867c-529b8aa55f63",
+  "effective_index": 4,
+  "raw_index": 80,
+  "category": "BrowseComp",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "Dr. Kang Se-hoon",
+  "judgement": {
+    "reasoning": "The task was to identify the individual charged in connection with the death of an artist matching a chain of biographical clues. The agent\u2019s search process was somewhat noisy at first, with several broad Google searches that did not directly isolate the person. However, it eventually converged on Shin Hae-chul, whose biography matched the key clues shown in the search results: hobbies including comics/computer games, a 1991 solo album followed by radio DJ work, and death due to medical negligence. From there, the agent searched for the doctor charged in connection with Shin Hae-chul\u2019s death and returned 'Dr. Kang Se-hoon.' This matches the ground truth '[REDACTED]' aside from hyphenation/romanization formatting, so the factual answer is correct. Tool use was inefficient but functional, the browser worked, no critical interaction failures occurred, and the final output was concise and in the requested format.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 11,
+    "tool_calls": 5,
+    "total_duration": 60.249236084055156,
+    "tokens": 28651,
+    "agent_turns": 7,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 26755,
+      "cached_read_input_tokens": 27648,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 1896,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.204479
+  }
+}

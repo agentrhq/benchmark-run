@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "55371adf-23f9-4f35-88d4-f342c972bf8e",
+  "effective_index": 93,
+  "raw_index": 98,
+  "category": "BrowseComp",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "Walter Allen",
+  "judgement": {
+    "reasoning": "The task was to identify the former co-owner of a Northwestern suburban photography business whose remaining owner later worked with his wife G.F.P. The agent\u2019s final answer was `[REDACTED]`, which exactly matches the verified ground truth. The trajectory was messy and included several weak exploratory searches, a 404 page, and a human-verification wall on Archives West, but the agent ultimately found a Google results snippet explicitly tying Frank Perkins, [REDACTED], and Gertie Fae Perkins to the relevant Seattle/Georgetown photography studio history. Output quality was correct because the final response was the exact requested name and nothing fabricated beyond that answer. Tool use was inefficient and partially blocked by captcha, but it still produced enough evidence to reach the correct result.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": true
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png",
+      "screenshots/004.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 41,
+    "tool_calls": 21,
+    "total_duration": 159.6889587501064,
+    "tokens": 44802,
+    "agent_turns": 23,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 41112,
+      "cached_read_input_tokens": 345600,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 3690,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.48906
+  }
+}

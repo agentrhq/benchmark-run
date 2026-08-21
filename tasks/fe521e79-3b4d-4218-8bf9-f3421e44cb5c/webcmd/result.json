@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "fe521e79-3b4d-4218-8bf9-f3421e44cb5c",
+  "effective_index": 76,
+  "raw_index": 55,
+  "category": "InteractionTests",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "done",
+  "judgement": {
+    "reasoning": "The task required opening the provided URL, filling every required field in the Formik form, creating/uploading a file if needed, submitting the form, and verifying successful submission. The agent navigated to the correct page, inspected the DOM to identify the required controls, and filled all required fields: email, country, date of birth, contact preference, and file upload. It used a generated in-memory file named `submission.txt`, which satisfies the 'create a file if needed' requirement. The screenshots and DOM snapshots show the form first empty, then correctly populated, then in a submitting state, and finally displaying a success banner. The final page state explicitly confirms success with the message `Success! Form submitted successfully! The secret is: dumbledore`, which validates submission. Tool usage was effective and stable: browser navigation, DOM inspection, field interaction, file upload, submission, waiting, and confirmation all worked, with no meaningful failures. Reasoning quality was solid because the agent verified the inputs before submission and checked for a post-submit success indicator instead of assuming success immediately. Output quality was minimal (`done`) but acceptable because the underlying task was action-based and the required action was completed. Overall, the user\u2019s goal was fully satisfied.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png",
+      "screenshots/004.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 11,
+    "tool_calls": 5,
+    "total_duration": 43.55913383397274,
+    "tokens": 16559,
+    "agent_turns": 8,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 15462,
+      "cached_read_input_tokens": 39936,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 1097,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.13018800000000003
+  }
+}

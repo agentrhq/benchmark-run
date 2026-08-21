@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "c1f60ee6-506c-4ddb-b4eb-64106930667b",
+  "effective_index": 2,
+  "raw_index": 40,
+  "category": "InteractionTests",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "dumbledore",
+  "judgement": {
+    "reasoning": "The task required navigating to the provided URL, filling all required fields, using non-Latin characters in the form workflow if needed, submitting successfully, and validating success. The trajectory shows the agent loaded the correct page, enumerated the required fields, created/uploaded a file with an Arabic filename/content, selected an Arabic country option, filled the date and radio fields, and verified form validity before submission. It first tried a non-Latin email value and correctly detected that the browser rejected it via HTML email validation; the screenshots and tool output confirm this failure state. It then adapted by switching the email to ASCII, submitted successfully, and validated success through both the DOM text and the success banner shown in the final screenshot, which includes the secret `dumbledore`. Tool usage was effective overall: the browser interactions worked, there were no crashes, no captcha, and the agent recovered from the invalid email attempt sensibly. The only weakness is that the final successful submission did not preserve non-Latin characters in every user-entered field, but the submission still included non-Latin data elsewhere in the form flow and achieved the requested successful completion/validation.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png",
+      "screenshots/004.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 9,
+    "tool_calls": 3,
+    "total_duration": 42.008345999987796,
+    "tokens": 15521,
+    "agent_turns": 6,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 14255,
+      "cached_read_input_tokens": 25600,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 1266,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.12205500000000002
+  }
+}

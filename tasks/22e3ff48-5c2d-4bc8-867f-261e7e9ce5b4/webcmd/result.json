@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "22e3ff48-5c2d-4bc8-867f-261e7e9ce5b4",
+  "effective_index": 33,
+  "raw_index": 86,
+  "category": "BrowseComp",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "Churrer\u00eda El Moro",
+  "judgement": {
+    "reasoning": "The user asked for the name of a specialty food shop meeting two conditions as of December 1, 2023: it had at least one location in both Mexico and California, one Mexico location was a 7.8-kilometer walk from the specified McDonald's in Polanco, and the California location was within a market that held the Thanksgiving Floral Arrangement Class in November 2023. The agent\u2019s trajectory established the California-side market condition well: it found the Northgate Market event result, then opened the event page showing \"Thanksgiving Floral Arrangement Class\" on November 20, 2023, confirming the relevant market. It then searched for the shop within Mercado Gonzalez/Northgate in Costa Mesa and found evidence that [REDACTED] had a U.S. location there. For Mexico, it searched El Moro locations in Mexico City and found Polanco-area addresses plus the official locations page, which is reasonably consistent with the required proximity clue. The agent did not explicitly compute or display the exact 7.8 km walking route from the specified McDonald's, so the validation of that subcondition was somewhat indirect; however, the final answer matches the verified ground truth exactly. Tool use was effective overall, with no major failures, browser instability, login blocks, or fabricated unsupported final entity. Output quality was correct: a single shop name, matching the requested result and the ground truth.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 11,
+    "tool_calls": 5,
+    "total_duration": 53.36595154204406,
+    "tokens": 24760,
+    "agent_turns": 7,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 23420,
+      "cached_read_input_tokens": 28672,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 1340,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.171636
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "755c9f4c-02e3-47fe-99ff-847a8037e227",
+  "effective_index": 26,
+  "raw_index": 45,
+  "category": "InteractionTests",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "done",
+  "judgement": {
+    "reasoning": "The task required the agent to open the provided URL, fill every required field including the rich text editor, create/upload a file if needed, submit the form, and validate successful submission. The trajectory shows the agent navigated to the correct page, inspected the DOM to identify the rich text editor, country select, birth date input, contact method control, file upload, and submit button. It initially hit some execution issues: a timeout during a long combined script, failed attempts to click the hidden radio input directly, and an unsuccessful role-based lookup for the Email control. Those were recovered correctly by inspecting the contact method markup and clicking the visible label with title \"Email\" instead.\n\nWhat went well: the agent filled the Quill rich text editor with `alex@example.com`, set country to `United States`, set birth date to `1990-05-15` (shown in the UI as `15/05/1990`), uploaded an in-memory file named `document.txt`, selected the email contact method, and clicked submit. Validation was confirmed both from the returned state (`filled` object shows all required values present) and from the success message `Success! Form submitted successfully! The secret is: dumbledore`. The final screenshot also visibly shows the success banner and the populated fields, including the selected contact star and uploaded filename.\n\nOutput quality was minimal (`done`) but acceptable because the user primarily asked for the browser action, not a detailed report. Tool usage was somewhat inefficient due to several failed runs and timeouts, but the browser interactions ultimately worked and the agent used inspection and recovery appropriately. Overall, the user\u2019s requested outcome was fully achieved and verified.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 24,
+    "tool_calls": 11,
+    "total_duration": 176.98518391605467,
+    "tokens": 44382,
+    "agent_turns": 14,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 41241,
+      "cached_read_input_tokens": 110080,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 3141,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.355475
+  }
+}

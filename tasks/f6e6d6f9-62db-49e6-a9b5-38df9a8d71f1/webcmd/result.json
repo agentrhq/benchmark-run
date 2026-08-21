@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "f6e6d6f9-62db-49e6-a9b5-38df9a8d71f1",
+  "effective_index": 60,
+  "raw_index": 32,
+  "category": "OM2W2",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "1) Mind2Web: Towards a Generalist Agent for the Web \u2014 PDF: https://arxiv.org/pdf/2306.06070 \u2014 Xiang Deng, The Ohio State University \u2014 v1: Fri, 9 Jun 2023 17:44:31 UTC; 2) WebArena: A Realistic Web Environment for Building Autonomous Agents \u2014 PDF: https://arxiv.org/pdf/2307.13854 \u2014 Shuyan Zhou, Carnegie Mellon University \u2014 v1: Tue, 25 Jul 2023 22:59:32 UTC; 3) AgentBench: Evaluating LLMs as Agents \u2014 PDF: https://arxiv.org/pdf/2308.03688 \u2014 Xiao Liu, Tsinghua University \u2014 v1: Mon, 7 Aug 2023 16:08:11 UTC; 4) A Real-World WebAgent with Planning, Long Context Understanding, and Program Synthesis \u2014 PDF: https://arxiv.org/pdf/2307.12856 \u2014 Izzeddin Gur, Google DeepMind \u2014 v1: Mon, 24 Jul 2023 14:56:30 UTC; 5) GPT-4V(ision) is a Generalist Web Agent, if Grounded \u2014 PDF: https://arxiv.org/pdf/2401.01614 \u2014 Boyuan Zheng, The Ohio State University \u2014 v1: Wed, 3 Jan 2024 08:33:09 UTC; 6) WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models \u2014 PDF: https://arxiv.org/pdf/2401.13919 \u2014 Hongliang He, Zhejiang University / Tencent AI Lab / Westlake University \u2014 v1: Thu, 25 Jan 2024 03:33:18 UTC; 7) VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks \u2014 PDF: https://arxiv.org/pdf/2401.13649 \u2014 Jing Yu Koh, Carnegie Mellon University \u2014 v1: Wed, 24 Jan 2024 18:35:21 UTC; 8) WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks? \u2014 PDF: https://arxiv.org/pdf/2403.07718 \u2014 Alexandre Drouin, ServiceNow Research and Mila \u2013 Quebec AI Research Institute \u2014 v1: Tue, 12 Mar 2024 14:58:45 UTC; 9) WebLINX: Real-World Website Navigation with Multi-Turn Dialogue \u2014 PDF: https://arxiv.org/pdf/2402.05930 \u2014 Xing Han L\u00f9, Mila Quebec AI Institute and McGill University \u2014 v1: Thu, 8 Feb 2024 18:58:02 UTC; 10) AutoWebGLM: A Large Language Model-based Web Navigating Agent \u2014 PDF: https://arxiv.org/pdf/2404.03648 \u2014 Hanyu Lai, Tsinghua University \u2014 v1: Thu, 4 Apr 2024 17:58:40 UTC.",
+  "judgement": {
+    "reasoning": "The task required finding 10 arXiv papers related to web agents with first-version submission dates between January 2023 and September 2024, and for each paper reporting the title, PDF link, first author name, first author affiliation, and first-version submission time. The agent delivered 10 distinct papers, all with arXiv PDF links and v1 timestamps that fall within the requested date window. The screenshots and trajectory show it successfully navigated arXiv pages and extracted submission-history data directly from arXiv. It also used arXiv HTML pages to infer author affiliations, which is a reasonable method for this task.\n\nWhat went well: the agent recovered from an initial Playwright locator failure, switched to a more specific selector, and then extracted structured metadata for the selected papers. The final output is complete enough for the user to use, and the selected papers are plausibly related to web agents. Tool usage was mostly effective; there was one failed browser command, but the recovery was immediate and did not derail the task. Browser handling appears stable overall, with working page loads and captured screenshots.\n\nWhat did not work as well: the agent did not visibly verify every first-author affiliation in the trajectory, so there is some residual accuracy risk on affiliations. It also did not show a rigorous filtering step proving these were exactly the best 10 or exhaustively searched, but the user only asked to find 10 related papers, not all papers. Output formatting is compact rather than tabular, but it still contains all requested fields.\n\nOverall, the task appears satisfied: the final result matches the requested content, uses the correct source site, and does not show evidence of fabricated details or missed mandatory fields. User satisfaction would likely be high despite minor verification gaps.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 12,
+    "tool_calls": 5,
+    "total_duration": 82.15162799996324,
+    "tokens": 30571,
+    "agent_turns": 7,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 28302,
+      "cached_read_input_tokens": 37888,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 2269,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.228524
+  }
+}

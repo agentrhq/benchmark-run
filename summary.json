@@ -1,0 +1,58 @@
+{
+  "schema_version": 2,
+  "complete": true,
+  "accuracy": {
+    "webcmd": {
+      "passed": 67,
+      "judged": 99,
+      "accuracy": 0.6767676767676768
+    }
+  },
+  "category_accuracy": {
+    "webcmd": {
+      "BrowseComp": {
+        "passed": 19,
+        "judged": 20,
+        "accuracy": 0.95
+      },
+      "GAIA": {
+        "passed": 11,
+        "judged": 20,
+        "accuracy": 0.55
+      },
+      "InteractionTests": {
+        "passed": 18,
+        "judged": 19,
+        "accuracy": 0.9473684210526315
+      },
+      "OM2W2": {
+        "passed": 8,
+        "judged": 20,
+        "accuracy": 0.4
+      },
+      "WebBenchREAD": {
+        "passed": 11,
+        "judged": 20,
+        "accuracy": 0.55
+      }
+    }
+  },
+  "statuses": {
+    "completed": 99
+  },
+  "metrics": {
+    "total_steps": 1626,
+    "total_tool_calls": 721,
+    "total_duration": 8808.950177876512,
+    "total_tokens": 3193816,
+    "total_agent_turns": 969,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 3003772,
+      "cached_read_input_tokens": 8958976,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 190044,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 25.199668
+  }
+}

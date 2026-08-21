@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "7fa92efb-8237-4c81-82dc-e0a5bdc0b675",
+  "effective_index": 81,
+  "raw_index": 56,
+  "category": "InteractionTests",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "done",
+  "judgement": {
+    "reasoning": "The task required the agent to open the provided Vue form URL, fill every required field, create/upload a file if needed, submit the form, and verify successful submission. The trajectory shows the agent navigated to the correct page, inspected the form fields, then filled the required email, selected a country, entered a future meeting date, chose a contact preference, and attached a generated text file via `setInputFiles`. It then clicked `Submit Form` and verified success by capturing a screenshot and reading page text that included the success banner: \"Success! Form submitted successfully! The secret is: dumbledore.\" The attached screenshots corroborate both the filled form state and the final submitted state with the success message visible. Tool usage was effective and low-friction: the browser automation commands succeeded, there were no meaningful failures, and the validation step was adequate. The only weak point is that the final user-facing output was just `done`, which is minimal, but since the task was action-oriented rather than requesting a detailed report, the core task satisfaction is complete.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 6,
+    "tool_calls": 2,
+    "total_duration": 26.578363416949287,
+    "tokens": 18490,
+    "agent_turns": 5,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 17726,
+      "cached_read_input_tokens": 11264,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 764,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.11718200000000001
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "b0bf1829-1145-4008-b7de-46244d8d50c2",
+  "effective_index": 57,
+  "raw_index": 71,
+  "category": "GAIA",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "31 years",
+  "judgement": {
+    "reasoning": "The task was to determine, according to Girls Who Code, how many years it took for the percentage of women computer scientists to change by 13% from a starting point of 37%. The agent successfully found the relevant Girls Who Code statement on the About Us page: in 1995, 37% of computer scientists were women, and today it is 24%, a 13-point drop. However, the agent then incorrectly used the current year 2026 to compute the elapsed time, producing 31 years. This does not match the required interpretation/ground truth, which is [REDACTED]. Tool usage was functional and the browser interactions succeeded; the failure was in reasoning and final calculation, not navigation. Output quality is therefore incorrect despite retrieving the right source text, so the user\u2019s request was not satisfied.",
+    "verdict": false,
+    "failure_reason": "The agent found the correct Girls Who Code statistic but computed the elapsed time incorrectly. It answered 31 years instead of the verified correct answer, [REDACTED]. Because the final answer is factually wrong and does not satisfy the ground truth, the task failed.",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png"
+    ]
+  },
+  "status": "completed",
+  "score": 0,
+  "metrics": {
+    "steps": 9,
+    "tool_calls": 3,
+    "total_duration": 40.47523295809515,
+    "tokens": 15713,
+    "agent_turns": 6,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 14866,
+      "cached_read_input_tokens": 27648,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 847,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.11356400000000003
+  }
+}

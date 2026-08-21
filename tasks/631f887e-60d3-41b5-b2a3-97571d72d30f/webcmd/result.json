@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "631f887e-60d3-41b5-b2a3-97571d72d30f",
+  "effective_index": 72,
+  "raw_index": 74,
+  "category": "GAIA",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "pears, bananas",
+  "judgement": {
+    "reasoning": "The task was to identify which fruits in Janet Fish's 2008 painting also appeared on the October 1949 breakfast menu for the ocean liner later used as a floating prop in The Last Voyage, then return them as a comma-separated list in clockwise order from 12 o'clock using plural forms. The agent ultimately returned `[REDACTED]`, which exactly matches the verified ground truth.\n\nWhat went well: the agent correctly identified the relevant ocean liner as the SS Ile de France, found the GG Archives breakfast menu page for October 1949, and produced the final answer in the requested format. The final response is concise, correctly ordered, comma-separated, and uses plural nouns.\n\nWhat did not work cleanly: the direct Dayton Art Institute object page returned a record-not-found page, and the agent then relied heavily on Google summaries and secondary search results to infer the fruit arrangement. Some of those results appear to reference benchmark-related material, so the sourcing path was not especially robust. Even so, the final answer itself is correct.\n\nTrajectory quality and tool use: browser actions generally worked, screenshots were captured, and the agent recovered from the broken museum page by switching search strategy. There were no major browser failures, no captcha, and no evidence of fabricated final output beyond the use of noisy search summaries.\n\nOverall user satisfaction prediction: high, because the user asked for a factual answer and the agent supplied the exact correct answer in the requested format.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png",
+      "screenshots/004.png",
+      "screenshots/005.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 24,
+    "tool_calls": 12,
+    "total_duration": 125.33080020803027,
+    "tokens": 38076,
+    "agent_turns": 14,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 35595,
+      "cached_read_input_tokens": 141824,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 2481,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.323317
+  }
+}

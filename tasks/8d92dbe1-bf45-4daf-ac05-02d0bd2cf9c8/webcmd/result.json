@@ -1,0 +1,49 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "8d92dbe1-bf45-4daf-ac05-02d0bd2cf9c8",
+  "effective_index": 53,
+  "raw_index": 90,
+  "category": "BrowseComp",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "William H. Major",
+  "judgement": {
+    "reasoning": "The task required identifying the gunner by first and last name, and the ground truth is explicitly `[REDACTED]`. The agent did substantial searching around possible WWII raids and aircraft names, but its research path was unfocused and repeatedly pivoted between unrelated raids and aircraft without establishing the correct pair of state-named aircraft or the correct raid narrative. It also hit a Cloudflare security verification page on Warfare History Network, which is clear anti-bot/captcha evidence, and never recovered by finding a reliable alternate primary source that confirmed the identity. The final answer, `William H. Major`, does not match the verified ground truth, so task satisfaction fails outright. Tool usage was partially effective for broad search, but the trajectory shows many speculative searches, weak source validation, and overreliance on snippets; overall user satisfaction would be low because the returned answer is incorrect.",
+    "verdict": false,
+    "failure_reason": "The final answer is incorrect: the verified correct answer is [REDACTED], but the agent returned William H. Major. The agent never correctly identified the relevant raid/aircraft pair or confirmed the gunner from a reliable source. It also encountered a Cloudflare verification block during research. Because the core factual answer is wrong, the task was not completed successfully.",
+    "impossible_task": false,
+    "reached_captcha": true
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png",
+      "screenshots/004.png",
+      "screenshots/005.png",
+      "screenshots/006.png"
+    ]
+  },
+  "status": "completed",
+  "score": 0,
+  "metrics": {
+    "steps": 51,
+    "tool_calls": 28,
+    "total_duration": 195.25422345893458,
+    "tokens": 72635,
+    "agent_turns": 30,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 67278,
+      "cached_read_input_tokens": 555008,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 5357,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.7746039999999998
+  }
+}

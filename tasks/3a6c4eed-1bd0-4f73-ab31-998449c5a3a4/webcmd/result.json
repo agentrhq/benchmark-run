@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "3a6c4eed-1bd0-4f73-ab31-998449c5a3a4",
+  "effective_index": 88,
+  "raw_index": 97,
+  "category": "BrowseComp",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "White Mischief (1987)",
+  "judgement": {
+    "reasoning": "The user asked for the name of a movie matching several linked clues: released in the 1980s, runtime between 1h35m and 1h50m, directed by someone born in British India in the 1940s who had been a comedy writer, and written by someone who left acting for evangelical Christianity and returned at age 40. The agent\u2019s trajectory shows a reasonable clue-by-clue search process: it identified James Fox from the evangelical-Christian/returned-at-40 clue, then searched for films he wrote in the 1980s, found `[REDACTED]`, and separately verified that `[REDACTED]` is a 1987 film with a 107-minute runtime and that Michael Radford was born in New Delhi in 1946. The final answer `[REDACTED] (1987)` matches the ground truth `[REDACTED]`, so task satisfaction is met. Tool usage was effective enough despite relying on Google result snippets rather than opening source pages directly; there were no visible browser failures, no fabricated mismatch with the evidence gathered, and the output format was concise and correct. Overall, the execution would satisfy the user because it produced the correct movie name from the supplied clues.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 10,
+    "tool_calls": 5,
+    "total_duration": 45.98445179103874,
+    "tokens": 23043,
+    "agent_turns": 7,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 21675,
+      "cached_read_input_tokens": 29696,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 1368,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.16426300000000002
+  }
+}

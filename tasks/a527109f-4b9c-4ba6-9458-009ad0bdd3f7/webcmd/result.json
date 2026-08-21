@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "a527109f-4b9c-4ba6-9458-009ad0bdd3f7",
+  "effective_index": 63,
+  "raw_index": 92,
+  "category": "BrowseComp",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "Government in the United States",
+  "judgement": {
+    "reasoning": "The task was to identify the textbook named in a 2010 Quote Investigator article as the earliest citation for the quote referenced by a 2021 financial literacy article. The agent successfully triangulated the newspaper identity via the 1907 name clue, found a relevant 2021 financial literacy article discussing a quote traced back to 1869, then opened the specific 2010 Quote Investigator page about the quote. On that page, the agent extracted the key evidence stating that the earliest citation located was in the 1933 textbook titled \"[REDACTED]\" by Claudius O. Johnson. The final answer exactly matches the ground truth.\n\nWhat went well: the agent used browser search effectively enough to reach the authoritative source, recovered from an intermediate timeout on a news page, and verified the answer on the Quote Investigator article itself. What did not work as well: some early searches were noisy and indirect, and one browser run timed out. Tool usage was still adequate overall because the failure was non-critical and the agent recovered cleanly. Output quality was correct and concise, with no invented information. Overall, the user\u2019s requested factual outcome was achieved fully.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 22,
+    "tool_calls": 11,
+    "total_duration": 98.17310875002295,
+    "tokens": 33411,
+    "agent_turns": 13,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 31364,
+      "cached_read_input_tokens": 89088,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 2047,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.26277400000000006
+  }
+}

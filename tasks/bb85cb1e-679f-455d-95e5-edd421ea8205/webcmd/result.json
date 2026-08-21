@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "bb85cb1e-679f-455d-95e5-edd421ea8205",
+  "effective_index": 61,
+  "raw_index": 52,
+  "category": "InteractionTests",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "done",
+  "judgement": {
+    "reasoning": "The task required navigating to the React Hook Form page, filling every required field, uploading a file if needed, submitting the form, and validating successful submission. The agent did this: it loaded the target URL, inspected the form fields, filled email (`alex@example.com`), selected country (`US` / United States), filled the birth date (`1990-05-15`), selected the required contact preference (`email`), and attached a text file via `setInputFiles`. It also captured the pre-submit values and verified the file input had one file attached. After clicking the submit button, the page showed a success banner with the text `Success! Form submitted successfully! The secret is: dumbledore`, which is also visible in the second screenshot and reflected in the DOM snapshot diff. Tool usage was effective and efficient: two browser-run commands accomplished both discovery and submission, with no failed browser actions shown. The final user-facing reply was minimal (`done`), but since the page state and evidence confirm the requested action was completed and validated successfully, overall task satisfaction is high.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 6,
+    "tool_calls": 2,
+    "total_duration": 29.567572542000562,
+    "tokens": 12800,
+    "agent_turns": 5,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 12046,
+      "cached_read_input_tokens": 16896,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 754,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.091298
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "9ba7ecfc-e5ad-43d3-9e0d-e380bb8891b6",
+  "effective_index": 96,
+  "raw_index": 59,
+  "category": "InteractionTests",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "done",
+  "judgement": {
+    "reasoning": "The task required navigating to the animated form, filling all required fields, submitting it, and validating successful submission. The agent did reach the correct page, populated some fields (`email`, `country`, `startDate`), attempted to select employment type and upload a file, and a later page inspection showed a success message: \"Form submitted successfully! The secret is: dumbledore\". However, the most important requirement was filling all required fields, and the validation evidence is inconsistent: after submission, the inspected state showed no employment radio selected and `resume` had `files: 0`, which strongly suggests at least some required inputs were not actually completed. The key form-filling run also hit a `BROWSER_RUN_TIMEOUT`, so the agent never obtained a clean confirmation that all required inputs were set before clicking submit. Tool usage was partially effective but not robust: one major run failed due to timeout, and the agent finished with a bare \"done\" instead of reporting the actual validation details. Overall, the submission appears to have happened, but the evidence does not support that all required fields were filled as requested, so task satisfaction is incomplete.",
+    "verdict": false,
+    "failure_reason": "The agent did not reliably verify that all required fields were filled before submission. Post-submit inspection showed the employment type unchecked and the resume upload empty, despite those appearing to be required inputs. A key browser run timed out, so the successful state was not validated cleanly. The final output also omitted the requested validation details and only said \"done\".",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png"
+    ]
+  },
+  "status": "completed",
+  "score": 0,
+  "metrics": {
+    "steps": 9,
+    "tool_calls": 3,
+    "total_duration": 60.995177667122334,
+    "tokens": 19275,
+    "agent_turns": 6,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 18371,
+      "cached_read_input_tokens": 18944,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 904,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.12844700000000003
+  }
+}

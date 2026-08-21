@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "53cd3515-d11a-4340-b352-e73f49e70d09",
+  "effective_index": 41,
+  "raw_index": 48,
+  "category": "InteractionTests",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "done",
+  "judgement": {
+    "reasoning": "The task required navigating to the provided Svelte form page, filling every required field, creating/uploading a file if necessary, submitting the form, and validating successful submission. The agent did all key actions successfully: it loaded the correct URL, inspected the form to identify required inputs, filled email, selected a theme, entered a birth date, chose a contact preference, and supplied a synthetic SVG file for the required profile picture field. It then submitted the form and verified success through both DOM text and the post-submit screenshot, which shows the green success banner with the message \"Success! Form submitted successfully! The secret is: dumbledore\" and the form retaining the entered values.\n\nTool usage was effective overall. The browser automation steps worked, the agent used page inspection to confirm field requirements, and there is no evidence of failed interactions, browser instability, or retries caused by execution errors. The uploaded file requirement was handled correctly via an in-memory file object, which satisfies the user instruction that a file may need to be created.\n\nOutput quality was minimal because the final response was only \"done,\" but the underlying task itself was completed and validated. The screenshots and recorded browser state support that the requested action actually happened. Overall, user satisfaction would likely be high because the form was completed and submitted exactly as requested.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 8,
+    "tool_calls": 3,
+    "total_duration": 34.25920162512921,
+    "tokens": 14037,
+    "agent_turns": 6,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 13087,
+      "cached_read_input_tokens": 24576,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 950,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.106223
+  }
+}

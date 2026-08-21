@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "run_id": "20260818T193952Z-pi-bu-bench-v1",
+  "benchmark": "BU_Bench_V1",
+  "task_id": "b79e09f2-0cb3-4c14-bfb5-aa834d64f858",
+  "effective_index": 11,
+  "raw_index": 22,
+  "category": "OM2W2",
+  "controller": "pi",
+  "model": "openai-codex/gpt-5.6-sol",
+  "reasoning_effort": "low",
+  "tool": "webcmd",
+  "final_answer": "Chain O\u2019 Lakes State Park \u2014 2355 E. 75 S., Albion, IN 46701 \u2014 https://www.in.gov/dnr/state-parks/parks-lakes/chain-o-lakes-state-park/ \u2014 234 miles; Ouabache State Park \u2014 4930 E. State Road 201, Bluffton, IN 46714 \u2014 https://www.in.gov/dnr/state-parks/parks-lakes/ouabache-state-park/ \u2014 231 miles; Pokagon State Park \u2014 450 Lane 100 Lake James, Angola, IN 46703 \u2014 https://www.in.gov/dnr/state-parks/parks-lakes/pokagon-state-parktrine-state-recreation-area/ \u2014 254 miles.",
+  "judgement": {
+    "reasoning": "The user asked for exactly three official state parks on the Dayton, Ohio to Notre Dame, Indiana trip, each with four fields: official park name, physical address, direct official state website link, and total driving distance for Dayton \u2192 park \u2192 Notre Dame under 260 miles. The agent produced three parks, all apparently Indiana state parks with IN.gov URLs, and all reported route distances were below 260 miles: Chain O\u2019 Lakes (234), Ouabache (231), and Pokagon (254). The Google Maps screenshots and extracted text support those mileage figures for all three parks, and the search results support Pokagon and Chain O\u2019 Lakes as official Indiana state parks with the listed addresses.\n\nWhat went well: the agent used Google Maps route URLs directly for the multi-stop distance requirement and captured screenshots showing the distances. It also used search results constrained to `in.gov` to establish official park pages, which is a reasonable way to verify official state management. The final answer is concise and contains all requested categories of information.\n\nWhat did not work: several browser runs timed out, and direct navigation to IN.gov failed later in the session. The agent never successfully loaded the Ouabache official page, so that one official link/address pairing was less strongly verified than the other two. Tool reliability was mixed, with multiple timeouts and one connection error, but the core Google Maps steps succeeded and enough evidence remained to support the final answer.\n\nTrajectory quality: the agent\u2019s reasoning was sound overall. It selected parks along the route, filtered by total distance under 260 miles, and tried to verify official state ownership via IN.gov. The main weakness was incomplete recovery after the IN.gov timeout and relying on URL patterns/search output for one park rather than a successfully opened official page.\n\nOutput quality: the final output is in a usable format and includes all required fields. Although not formatted as a list or table, it is complete and understandable. User satisfaction would likely be reasonably high because the requested parks, distances, addresses, and official links are all present, despite some verification gaps in the browsing trace.",
+    "verdict": true,
+    "failure_reason": "",
+    "impossible_task": false,
+    "reached_captcha": false
+  },
+  "evidence": {
+    "transcript": "transcript.jsonl",
+    "screenshots": [
+      "screenshots/001.png",
+      "screenshots/002.png",
+      "screenshots/003.png",
+      "screenshots/004.png",
+      "screenshots/005.png"
+    ]
+  },
+  "status": "completed",
+  "score": 1,
+  "metrics": {
+    "steps": 22,
+    "tool_calls": 10,
+    "total_duration": 188.4909235839732,
+    "tokens": 32431,
+    "agent_turns": 12,
+    "controller_token_usage": {
+      "non_cached_input_tokens": 29850,
+      "cached_read_input_tokens": 110080,
+      "cached_write_input_tokens": 0,
+      "output_tokens": 2581,
+      "reasoning_output_tokens": null
+    },
+    "estimated_api_cost_usd": 0.28171999999999997
+  }
+}
